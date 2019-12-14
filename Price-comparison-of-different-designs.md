@@ -7,7 +7,7 @@
 * price of ECG electrode connectors is not included
 * price of galvanic isolation is not included
  
-## Scenario #1: using dedicated chip for ECG
+## Scenario #1: using dedicated chip for ECC
 * [ADS1298IPAG](https://www.mouser.fr/ProductDetail/Texas-Instruments/ADS1298IPAG?qs=sGAEpiMZZMsZtvfwwjgKgb7FgsjnOGi%2F) (8 channels) was selected due to the fact that it's not in BGA package
 * only ADS1298IPAG is needed
 * **Cost 9 euro per channel, 35 euro total.**
