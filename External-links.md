@@ -1,3 +1,6 @@
+# General
+* [EEG frontent limitations](https://www.analog.com/en/technical-articles/optimizing-performance-and-lowering-power-in-an-eeg-amplifier.html)
+
 # ADS1298IPAG
 
 * [ADS1298IPAG datasheet](http://www.ti.com/lit/ds/symlink/ads1296.pdf)
